@@ -4,6 +4,7 @@ Smalltalkje follows a modular architecture with several interacting subsystems t
 
 ### High-Level Architecture
 
+```ascii
 +---------------------------------+
 |         Smalltalk Image         |
 | (Objects, Classes, Methods, etc)|
@@ -20,6 +21,7 @@ Smalltalkje follows a modular architecture with several interacting subsystems t
 |         Platform Support        |
 | (ESP32, Mac, I/O, WiFi, etc)    |
 +---------------------------------+
+```
 
 ### Key Architectural Components
 
